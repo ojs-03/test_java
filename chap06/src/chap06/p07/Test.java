@@ -1,4 +1,4 @@
-package chap07.p07;
+package chap06.p07;
 
 public class Test {
 
