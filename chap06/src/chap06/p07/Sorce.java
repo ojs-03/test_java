@@ -28,43 +28,12 @@ public class Sorce {
 		return "판매하는 차량정보 : [" + color + ", " + car + ", " + km + ", " + year + "]";
 	}
 
-	public String getColor() {
-		return color;
-	}
-
-	public void setColor(String color) {
+	public Sorce(String color, String car, int km, int year, boolean wd) {
+		super();
 		this.color = color;
-	}
-
-	public String getCar() {
-		return car;
-	}
-
-	public void setCar(String car) {
 		this.car = car;
-	}
-
-	public int getKm() {
-		return km;
-	}
-
-	public void setKm(int km) {
 		this.km = km;
-	}
-
-	public int getYear() {
-		return year;
-	}
-
-	public void setYear(int year) {
 		this.year = year;
-	}
-
-	public boolean isWd() {
-		return wd;
-	}
-
-	public void setWd(boolean wd) {
 		this.wd = wd;
 	}
 
