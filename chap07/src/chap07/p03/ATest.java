@@ -4,7 +4,7 @@ public class ATest {
 
 	public static void main(String[] args) {
 		// A 객체를 생성
-		A a = new A();
+		A a = new A(3,4);
 		
 		//멤버변수 m=3 n=4 저장
 		//a.setM(3);
