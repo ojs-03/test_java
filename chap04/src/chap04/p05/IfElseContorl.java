@@ -6,9 +6,7 @@ public class IfElseContorl {
 		// if(){} else{}
 		if (5 > 3) {
 			System.out.printf("%s \n", "실행1");
-		} else {
-			System.out.printf("%s \n", "실행2");
-		}
+		} 
 		int num1 = 10, num2 = 5, num3 = 0;
 		
 		if (num1 > num2) {
