@@ -10,19 +10,30 @@ public class Student {
 	// 정적멤버변수(Student 모든객체가 공통으로 사용)
 	public static String schoolName;
 	public static int studentObjectCount = 0;
+	public static int[] scoreArray = new int[10]; 	
+	static {
+		System.out.println("정적블록 초기화기능입니다");
+		schoolName = "미성고";
+		studentObjectCount = 0;
+		for (int i = 0; i < scoreArray.length; i++) {
+			scoreArray[i] = i; 
+		}
+		}
+	
 
 	// 생성자(디생,매생,this통합) : class
 	public Student() {
 		this(null, 0, 0, 0);
+		System.out.println("생성자함수입니다.");
 	}
 
-	public Student(String name, int kot, int eng, int math) {
+	public Student(String name, int kor, int eng, int math) {
 		super();
 		//객체가 만들어질 때 마다 객체 카운트를 증가시킨다
 		Student.studentObjectCount++;
 		
 		this.name = name;
-		this.kor = kot;
+		this.kor = kor;
 		this.eng = eng;
 		this.math = math;
 	}
