@@ -11,7 +11,7 @@ public class CarTest {
 		String type = null;
 		String name = null;
 		int no = 0;
-		boolean obstacleFlag = true // 장애물 없음
+		boolean obstacleFlag = true; // 장애물 없음
 		
 		//프로그램 시작
 		// 1. 자동차의 컬러와 엔진을 지정
