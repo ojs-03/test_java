@@ -24,7 +24,7 @@ public class IntegerTest {
 
 		// 실수형변수 = 정수값 , 문제가 되지 않는다.
 		// float 변수 = double 상수값은 못받는다.
-		float floatdata = 2_147_483_647;
+		float floatdata = 2_147_483;
 		double doubleData = 119_223_372_036_854_775_807.0;
 		System.out.printf("doubleData = %15f \n", doubleData);
 
