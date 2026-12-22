@@ -93,5 +93,10 @@ public class ArrayListMain3 {
 		al5.add("가가");
 		System.out.println(al5);
 
+		// 18. List내용중에 원하는 객체가 있는지 체크하는 함수
+		// contians(Object obj)
+		System.out.printf("[가, 나, 다, 가가]contains(바): %s \n", al5.contains("바"));
+		System.out.printf("[가, 나, 다, 가가]contains(가): %s \n", al5.contains("가"));
+
 	}
 }
