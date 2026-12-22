@@ -24,11 +24,6 @@ public class Dog extends Animal {
 	
 	
 	@Override
-		public void setName(String name) {
-			super.setName("강아지");
-		}
-	
-	@Override
 	public void sound() {
 		System.out.println("멍멍");
 	}

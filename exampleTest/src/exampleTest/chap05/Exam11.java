@@ -13,7 +13,7 @@ public class Exam11 {
 		a[1] = c;
 		
 		for (int i = 0; i < a.length; i++) {
-			System.out.println();
+			a[i].sound();
 		}
 		
 		System.out.println(d.getName());
