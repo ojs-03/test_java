@@ -20,7 +20,7 @@ public class Exam05 {
 				break;
 			}
 		}
-		System.out.println("올바른 숫자갑을 입력");
+		System.out.println("올바른 숫자값을 입력");
 		for (int i = 0; i >= 1; i--) {
 			// System.out.printf("%d\n", i + 1);
 			for (int j = 0; j < i + 1; j++) {
