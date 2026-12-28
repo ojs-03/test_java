@@ -3,7 +3,7 @@ package exampleTest.chap07_2.view;
 import java.util.List;
 import java.util.Scanner;
 
-import exampleTest.chap07_2.contoller.StudentContoller;
+import exampleTest.chap07_2.controller.StudentContoller;
 import exampleTest.chap07_2.model.Student;
 
 public class StudentView {

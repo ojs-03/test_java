@@ -6,6 +6,7 @@ public class Music implements Comparable<Music> {
 	// 멤변(인멤,정멤,(인상수,정상수:명시적초기값)
 	private String title;
 	private String singer;
+	private int rank;
 
 	// 생성자(디생,매생,this통합,부모생성자책임), (static블럭)
 	public Music() {
@@ -35,6 +36,14 @@ public class Music implements Comparable<Music> {
 		this.singer = singer;
 	}
 
+	public int getRank() {
+		return rank;
+	}
+
+	public void setRank(int rank) {
+		this.rank = rank;
+	}
+
 	@Override
 	public int hashCode() {
 		// TODO Auto-generated method stub
@@ -53,16 +62,20 @@ public class Music implements Comparable<Music> {
 
 	@Override
 	public int compareTo(Music m) {
+		// 1차 정렬(음수,0,양수)
 		int result = this.title.compareTo(m.title);
 		if (result != 0) {
 			return result;
 		}
+		// 2차 정렬
 		return this.singer.compareTo(m.singer);
 	}
 
 	@Override
 	public String toString() {
-		return " [" + title + ", " + singer + "]";
+		return "[" + title + "," + singer + "," + rank + "]";
 	}
+
+	
 
 }

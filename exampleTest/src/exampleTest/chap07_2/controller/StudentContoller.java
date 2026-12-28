@@ -1,4 +1,4 @@
-package exampleTest.chap07_2.contoller;
+package exampleTest.chap07_2.controller;
 
 import java.util.ArrayList;
 import java.util.List;
